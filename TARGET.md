@@ -30,9 +30,9 @@ I have a deep passion for sharing knowledge and promoting learning. My journey i
 
 ![Web, Data Bases, Libraries, Runtimes and Technologies](./assets/composites/web-data-bases-libraries-runtimes-and-technologies.png)
 
-## PDEs, IDEs, Frameworks and DevOps Tools  
+## PDEs, ADEs, IDEs, Frameworks and DevOps Tools  
 
-![PDEs, IDEs, Frameworks and DevOps Tools](./assets/composites/pdes-ides-frameworks-and-devops-tools.png)
+![PDEs, ADEs, IDEs, Frameworks and DevOps Tools](./assets/composites/pdes-ades-ides-frameworks-and-devops-tools.png)
 
 ## Game Development Tools and Engines  
 
@@ -69,7 +69,7 @@ I have a deep passion for sharing knowledge and promoting learning. My journey i
 
 ## Stats  
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=sdkitagawa&theme=dark&hide_border=false)
+[![Streak](https://github-readme-streak-stats.herokuapp.com?user=sdkitagawa&theme=tokyonight-duo)](https://git.io/streak-stats)
 
 ##  Support my work  
 
