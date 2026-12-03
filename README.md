@@ -30,15 +30,15 @@ I have a deep passion for sharing knowledge and promoting learning. My journey i
 
 ![Web, Data Bases, Libraries, Runtimes and Technologies](./assets/composites/web-data-bases-libraries-runtimes-and-technologies.png)
 
-## PDEs, IDEs, Frameworks and DevOps Tools  
+## PDEs, ADEs, IDEs, Frameworks and DevOps Tools  
 
-![PDEs, IDEs, Frameworks and DevOps Tools](./assets/composites/pdes-ides-frameworks-and-devops-tools.png)
+![PDEs, ADEs, IDEs, Frameworks and DevOps Tools](./assets/composites/pdes-ades-ides-frameworks-and-devops-tools.png)
 
 ## Game Development Tools and Engines  
 
 ![Game Development Tools and Engines](./assets/composites/game-development-tools-and-engines.png)
 
-## Operational Systems  
+## Operating Systems  
 
 ![Operating Systems](./assets/composites/operating-system.png)
 
