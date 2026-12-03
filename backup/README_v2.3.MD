@@ -107,12 +107,13 @@ I have a deep passion for sharing knowledge and promoting learning. My journey i
     </picture>
 </div>
 
-## PDEs, IDEs, Frameworks and DevOps Tools  
+## PDEs, ADEs, IDEs, Frameworks and DevOps Tools  
 
 <div>
     <picture>
         <img src="../assets/neovim-modern-auto.svg" alt="Neovim" title="Neovim" width="48" height="50" hspace="2" loading="lazy">
         <img src="../assets/vim-auto.svg" alt="Vim" title="Vim" width="48" height="50" hspace="2" loading="lazy">
+        <img src="../assets/orca-dark.svg" alt="Orca" title="Orca" width="48" height="50" hspace="2" loading="lazy">
         <img src="../assets/vscode-auto.svg" alt="Visual Studio Code" title="Visual Studio Code" width="48" height="50" hspace="2" loading="lazy">
         <img src="../assets/vscodeinsiders-auto.svg" alt="Visual Studio Code Insiders" title="Visual Studio Code Insiders" width="48" height="50" hspace="2" loading="lazy">
         <img src="../assets/visualstudio-auto.svg" alt="Visual Studio" title="Visual Studio" width="48" height="50" hspace="2" loading="lazy">
@@ -178,7 +179,7 @@ I have a deep passion for sharing knowledge and promoting learning. My journey i
     </picture>
 </div>
 
-## Operational Systems  
+## Operating Systems  
 
 <div>
     <picture>
