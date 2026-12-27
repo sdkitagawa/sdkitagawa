@@ -73,7 +73,7 @@ I have a deep passion for sharing knowledge and promoting learning. My journey i
         <img src="../assets/filezilla-auto.svg" alt="FileZilla" title="FileZilla" width="48" height="50" hspace="2" loading="lazy">
         <img src="../assets/ipboard-auto.svg" alt="Invision Power Board" title="Invision Power Board" width="48" height="50" hspace="2" loading="lazy">
         <img src="../assets/gtk-auto.svg" alt="GTK" title="GTK" width="48" height="50" hspace="2" loading="lazy">
-        <img src="../assets/libuv-auto.svg" alt="Openresty" title="Openresty" width="48" height="50" hspace="2" loading="lazy">
+        <img src="../assets/libuv-auto.svg" alt="Libuv" title="Libuv" width="48" height="50" hspace="2" loading="lazy">
         <img src="../assets/sdl-auto.svg" alt="SDL" title="SDL" width="48" height="50" hspace="2" loading="lazy">
         <img src="../assets/qt-auto.svg" alt="Qt" title="Qt" width="48" height="50" hspace="2" loading="lazy">
         <img src="../assets/openresty-auto.svg" alt="Openresty" title="Openresty" width="48" height="50" hspace="2" loading="lazy">
